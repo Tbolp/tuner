@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "storeFile": "C:/Users/Tbolp/Documents/projects/tuner/tuner.p12",
+          "storePassword": "0000001869CFD7717F0A46B4710236183BE7C68FEFC964C10FF39D546341E6C9379C99A0684693A5",
+          "keyAlias": "tuner",
+          "keyPassword": "0000001874DEB33F8EF8112EA1A3FA5A0958035D9BE3769434A5296DE5E904176F9599EE5AFFBB2E",
+          "signAlg": "SHA256withECDSA",
+          "profile": "C:/Users/Tbolp/Documents/projects/tuner/tunerDebug.p7b",
+          "certpath": "C:/Users/Tbolp/Documents/projects/tuner/tuner.cer"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "6.0.0(20)",
+        "compatibleSdkVersion": "5.1.0(18)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": false
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
